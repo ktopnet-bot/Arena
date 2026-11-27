@@ -1,57 +1,22 @@
 {
-  "name": "Spool 3.0 — Fabrication de tuyauterie",
+  "name": "Spool 3.1",
   "short_name": "Spool",
-  "description": "Créer, chiffrer et contrôler les spools de tuyauterie à partir des isométriques. Poids, peinture, soudures SW/FW et pouces à souder, hors ligne.",
-  "lang": "fr",
-  "dir": "ltr",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
-  "display_override": ["window-controls-overlay", "standalone", "minimal-ui"],
-  "orientation": "any",
-  "background_color": "#f3f2ee",
-  "theme_color": "#121a1d",
-  "id": "./",
-  "categories": ["business", "productivity", "utilities"],
-  "author": "Kamel Nasralli",
+  "background_color": "#f3f6fa",
+  "theme_color": "#17324d",
+  "description": "Métré et préparation de spools de tuyauterie",
   "icons": [
     {
-      "src": "icon.svg",
-      "sizes": "any",
-      "type": "image/svg+xml",
-      "purpose": "any"
-    },
-    {
-      "src": "icon.svg",
-      "sizes": "any",
-      "type": "image/svg+xml",
-      "purpose": "maskable"
-    },
-    {
-      "src": "icon.svg",
+      "src": "icons/icon-192.png",
       "sizes": "192x192",
-      "type": "image/svg+xml"
+      "type": "image/png"
     },
     {
-      "src": "icon.svg",
+      "src": "icons/icon-512.png",
       "sizes": "512x512",
-      "type": "image/svg+xml"
-    }
-  ],
-  "shortcuts": [
-    {
-      "name": "Créer des spools",
-      "short_name": "Créer",
-      "description": "Ouvrir le poste de fabrication",
-      "url": "./index.html",
-      "icons": [{ "src": "icon.svg", "sizes": "any", "type": "image/svg+xml" }]
-    },
-    {
-      "name": "Rapports",
-      "short_name": "Rapports",
-      "description": "Consulter les rapports par page et spool",
-      "url": "./index.html#reports",
-      "icons": [{ "src": "icon.svg", "sizes": "any", "type": "image/svg+xml" }]
+      "type": "image/png"
     }
   ]
 }
