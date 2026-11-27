@@ -1,0 +1,71 @@
+{
+  "meta": {
+    "app": "Spool",
+    "appVersion": "3.0",
+    "author": "Kamel Nasralli",
+    "description": "Jeu de démonstration — 22 spools, 55 SW atelier. Import tolérant : alias anglais, longueurs mm, sous-types majuscules, matériaux normalisés.",
+    "expected": { "spools": 22, "shopWelds": 55, "pipesOver12m": 0 }
+  },
+  "items": [
+    { "iso": "150-CS-31-153-2A3-HC P3", "spool": "SP01", "cat": "PIPE", "sub": "", "nps": "6 in", "sch": "STD", "length": 6142, "qty": 1, "material": "A106 Gr.B", "vend": "BW" },
+    { "iso": "150-CS-31-153-2A3-HC P3", "spool": "SP01", "cat": "ELBOW", "sub": "90 LR", "nps": "DN150", "sch": "STD", "cls": 150, "qty": 1, "material": "A106", "vend": "BW" },
+    { "iso": "150-CS-31-153-2A3-HC P3", "spool": "SP01", "cat": "BRIDE", "sub": "wn", "nps": 6, "sch": "STD", "cls": 150, "facing": "RF", "qty": 1, "material": "A105", "vend": "BW" },
+
+    { "iso": "150-CS-31-153-2A3-HC P3", "spool": "SP02", "cat": "pipe", "nps": "6 in", "sch": "STD", "length": 6142, "qty": 1, "material": "A106", "vend": "BW" },
+    { "iso": "150-CS-31-153-2A3-HC P3", "spool": "SP02", "cat": "elbow", "sub": "90LR", "nps": 6, "sch": "STD", "qty": 1, "material": "A106", "vend": "BW" },
+    { "iso": "150-CS-31-153-2A3-HC P3", "spool": "SP02", "cat": "bride", "sub": "WN", "nps": 6, "cls": 150, "qty": 1, "material": "A105" },
+
+    { "iso": "150-CS-31-153-2A3-HC P3", "spool": "SP03", "cat": "pipe", "nps": "6 in", "sch": "STD", "length": 6142, "qty": 1, "material": "A106" },
+    { "iso": "150-CS-31-153-2A3-HC P3", "spool": "SP03", "cat": "elbow", "sub": "90 LR", "nps": "6 in", "sch": "STD", "qty": 1, "material": "A106" },
+    { "iso": "150-CS-31-153-2A3-HC P3", "spool": "SP03", "cat": "flange", "sub": "WN", "nps": 6, "cls": 150, "qty": 1, "material": "A105" },
+
+    { "iso": "150-CS-31-153-2A3-HC P3", "spool": "SP04", "cat": "pipe", "nps": "6 in", "sch": "STD", "length": 6142, "qty": 1, "material": "A106" },
+    { "iso": "150-CS-31-153-2A3-HC P3", "spool": "SP04", "cat": "elbow", "sub": "90LR", "nps": 6, "sch": "STD", "qty": 1, "material": "A106" },
+    { "iso": "150-CS-31-153-2A3-HC P3", "spool": "SP04", "cat": "flange", "sub": "WN", "nps": 6, "cls": 150, "qty": 1, "material": "A105" },
+
+    { "iso": "150-CS-31-153-2A3-HC P3", "spool": "SP05", "cat": "pipe", "nps": "6 in", "sch": "STD", "length": 6142, "qty": 1, "material": "A106" },
+    { "iso": "150-CS-31-153-2A3-HC P3", "spool": "SP05", "cat": "ELBOW", "sub": "90 LR", "nps": 6, "sch": "STD", "qty": 1, "material": "A106" },
+    { "iso": "150-CS-31-153-2A3-HC P3", "spool": "SP05", "cat": "BRIDE", "sub": "WN", "nps": 6, "cls": 150, "qty": 1, "material": "A105" },
+
+    { "iso": "150-CS-31-153-2A3-HC P3", "spool": "SP06", "cat": "pipe", "nps": "6 in", "sch": "STD", "length": 6142, "qty": 1, "material": "A106" },
+    { "iso": "150-CS-31-153-2A3-HC P3", "spool": "SP06", "cat": "elbow", "sub": "90lr", "nps": 6, "sch": "STD", "qty": 1, "material": "A106" },
+    { "iso": "150-CS-31-153-2A3-HC P3", "spool": "SP06", "cat": "flange", "sub": "WN", "nps": 6, "cls": 150, "qty": 1, "material": "A105" },
+
+    { "iso": "150-CS-31-153-2A3-HC P3", "spool": "SP07", "cat": "pipe", "nps": "6 in", "sch": "STD", "length": 6142, "qty": 1, "material": "A106" },
+    { "iso": "150-CS-31-153-2A3-HC P3", "spool": "SP07", "cat": "elbow", "sub": "90 LR", "nps": 6, "sch": "STD", "qty": 1, "material": "A106" },
+    { "iso": "150-CS-31-153-2A3-HC P3", "spool": "SP07", "cat": "flange", "sub": "wn", "nps": 6, "cls": 150, "qty": 1, "material": "A105" },
+
+    { "iso": "150-CS-31-153-2A3-HC P3", "spool": "SP08", "cat": "pipe", "nps": "6 in", "sch": "STD", "length": 6142, "qty": 1, "material": "A106" },
+    { "iso": "150-CS-31-153-2A3-HC P3", "spool": "SP08", "cat": "elbow", "sub": "90LR", "nps": 6, "sch": "STD", "qty": 1, "material": "A106" },
+    { "iso": "150-CS-31-153-2A3-HC P3", "spool": "SP08", "cat": "flange", "sub": "WN", "nps": 6, "cls": 150, "qty": 1, "material": "A105" },
+
+    { "iso": "200-CS-32-201-2A2-HC P2", "spool": "SP09", "cat": "pipe", "nps": 8, "sch": "STD", "length": 8500, "qty": 1, "material": "A106", "vend": "BW" },
+    { "iso": "200-CS-32-201-2A2-HC P2", "spool": "SP09", "cat": "elbow", "sub": "90LR", "nps": 8, "sch": "STD", "qty": 1, "material": "A106" },
+    { "iso": "200-CS-32-201-2A2-HC P2", "spool": "SP09", "cat": "flange", "sub": "WN", "nps": 8, "cls": 300, "qty": 1, "material": "A105" },
+
+    { "iso": "200-CS-32-201-2A2-HC P2", "spool": "SP10", "cat": "pipe", "nps": 8, "sch": "STD", "length": 8500, "qty": 1, "material": "A106" },
+    { "iso": "200-CS-32-201-2A2-HC P2", "spool": "SP10", "cat": "elbow", "sub": "90LR", "nps": 8, "sch": "STD", "qty": 1, "material": "A106" },
+    { "iso": "200-CS-32-201-2A2-HC P2", "spool": "SP10", "cat": "flange", "sub": "WN", "nps": 8, "cls": 300, "qty": 1, "material": "A105" },
+
+    { "iso": "200-CS-32-201-2A2-HC P2", "spool": "SP11", "cat": "pipe", "nps": 8, "sch": "STD", "length": 8500, "qty": 1, "material": "A106" },
+    { "iso": "200-CS-32-201-2A2-HC P2", "spool": "SP11", "cat": "elbow", "sub": "90LR", "nps": 8, "sch": "STD", "qty": 1, "material": "A106" },
+    { "iso": "200-CS-32-201-2A2-HC P2", "spool": "SP11", "cat": "flange", "sub": "WN", "nps": 8, "cls": 300, "qty": 1, "material": "A105" },
+
+    { "iso": "200-CS-32-201-2A2-HC P2", "spool": "SP12", "cat": "elbow", "sub": "90LR", "nps": 8, "sch": "STD", "qty": 1, "material": "A106" },
+    { "iso": "200-CS-32-201-2A2-HC P2", "spool": "SP13", "cat": "elbow", "sub": "90LR", "nps": 8, "sch": "STD", "qty": 1, "material": "A106" },
+    { "iso": "200-CS-32-201-2A2-HC P2", "spool": "SP14", "cat": "elbow", "sub": "90LR", "nps": 8, "sch": "STD", "qty": 1, "material": "A106" },
+    { "iso": "200-CS-32-201-2A2-HC P2", "spool": "SP15", "cat": "elbow", "sub": "90LR", "nps": 8, "sch": "STD", "qty": 1, "material": "A106" },
+
+    { "iso": "100-S316-33-118-1A1-HC P4", "spool": "SP16", "cat": "coude", "sub": "90 LR", "nps": 4, "sch": "10S", "qty": 1, "material": "316L" },
+    { "iso": "100-S316-33-118-1A1-HC P4", "spool": "SP17", "cat": "coude", "sub": "90LR", "nps": 4, "sch": "10S", "qty": 1, "material": "316L" },
+    { "iso": "100-S316-33-118-1A1-HC P4", "spool": "SP18", "cat": "coude", "sub": "90LR", "nps": 4, "sch": "10S", "qty": 1, "material": "316L" },
+    { "iso": "100-S316-33-118-1A1-HC P4", "spool": "SP19", "cat": "coude", "sub": "90LR", "nps": 4, "sch": "10S", "qty": 1, "material": "316L" },
+    { "iso": "100-S316-33-118-1A1-HC P4", "spool": "SP20", "cat": "coude", "sub": "90LR", "nps": 4, "sch": "10S", "qty": 1, "material": "316L" },
+    { "iso": "100-S316-33-118-1A1-HC P4", "spool": "SP21", "cat": "coude", "sub": "90LR", "nps": 4, "sch": "10S", "qty": 1, "material": "316L" },
+    { "iso": "100-S316-33-118-1A1-HC P4", "spool": "SP22", "cat": "coude", "sub": "90LR", "nps": 4, "sch": "10S", "qty": 1, "material": "316L" }
+  ],
+  "bom": {
+    "150-CS-31-153-2A3-HC P3": 49.136,
+    "200-CS-32-201-2A2-HC P2": 25.5
+  }
+}
