@@ -1,5 +1,11 @@
 # Journal des modifications
 
+## 3.6
+- Supprimé : les deux limites réglables (poids max d'un spool, tube max). Le contrôle de tube > 12 m reste fixe.
+- Scanner : les lignes « tige filetée + écrous » sont toujours masquées (la boulonnerie reste comptée automatiquement avec les brides).
+- Scanner : plus de confirmation « lignes sans spool » à l'ajout (les spools se créent à la main ensuite).
+- Correction : un robinet-vanne dont la description cite « joint spirale » ou « chapeau boulonné » n'était plus ignoré ; sa matière n'est plus lue « inox 316 » à cause du joint (corps A216 WCB = acier carbone).
+
 ## 3.5
 - Nettoyage : 47 fonctions inutilisées retirées (anciens restes du scanner : tampons, spools, soudures et cotes du dessin ; fonctions mortes) — fichier allégé de 56 Ko, démarrage et scan plus rapides.
 - Créer spools : limites de transport réglables (poids max d'un spool, tube max, 5000 kg et 12 m par défaut) et contrôle automatique par spool : tube trop long, spool trop lourd, pièces sans joint à souder.
