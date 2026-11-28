@@ -1,5 +1,10 @@
 # Journal des modifications
 
+## 3.5
+- Nettoyage : 47 fonctions inutilisées retirées (anciens restes du scanner : tampons, spools, soudures et cotes du dessin ; fonctions mortes) — fichier allégé de 56 Ko, démarrage et scan plus rapides.
+- Créer spools : limites de transport réglables (poids max d'un spool, tube max, 5000 kg et 12 m par défaut) et contrôle automatique par spool : tube trop long, spool trop lourd, pièces sans joint à souder.
+- Chaque spool affiche aussi sa longueur de tube et sa surface de peinture.
+
 ## 3.4
 - Scanner : si le moteur de lecture ne peut pas se charger (page ouverte dans l'application Claude), un seul message clair remplace la liste de pages vides ; délai de chargement réduit à 60 s.
 
