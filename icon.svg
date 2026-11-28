@@ -1,27 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-label="Spool 3.0">
-  <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#1c2b2d"/>
-      <stop offset="1" stop-color="#0e1719"/>
-    </linearGradient>
-    <linearGradient id="orange" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#f58555"/>
-      <stop offset="1" stop-color="#dd4d25"/>
-    </linearGradient>
-  </defs>
-  <rect width="512" height="512" rx="112" fill="url(#bg)"/>
-  <g fill="none" stroke="#30494b" stroke-width="2" opacity=".65">
-    <path d="M64 392h384M64 392V96M104 352h304M104 352V128"/>
-  </g>
-  <g fill="url(#orange)">
-    <rect x="136" y="172" width="60" height="168" rx="14"/>
-    <rect x="316" y="172" width="60" height="168" rx="14"/>
-    <rect x="196" y="240" width="120" height="32" rx="12"/>
-  </g>
-  <g fill="none" stroke="#f6d4c7" stroke-width="7" opacity=".8">
-    <path d="M166 150v-22M346 150v-22M166 384v-22M346 384v-22"/>
-  </g>
-  <circle cx="256" cy="256" r="188" fill="none" stroke="#f07042" stroke-width="2" stroke-dasharray="6 14" opacity=".35"/>
-  <text x="256" y="448" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="34" font-weight="700" fill="#f4e9e3" text-anchor="middle" letter-spacing="10">SPOOL</text>
-  <text x="256" y="476" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="16" fill="#92a9a4" text-anchor="middle" letter-spacing="5">VERSION 3.0</text>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7c3aed"/><stop offset="1" stop-color="#2e1065"/></linearGradient></defs>
+<rect width="512" height="512" rx="112" fill="url(#g)"/>
+<g transform="translate(256 256) scale(1) translate(-256 -256) translate(-6 6)">
+<path d="M130 340H258a42 42 0 0 0 42-42V176" fill="none" stroke="#fff" stroke-width="46" stroke-linejoin="round"/>
+<rect x="104" y="296" width="24" height="88" rx="6" fill="#fff"/>
+<rect x="258" y="144" width="84" height="24" rx="6" fill="#fff"/>
+<g fill="#fbbf24" stroke="#2e1065" stroke-width="7"><circle cx="196" cy="340" r="15"/><circle cx="300" cy="244" r="15"/></g>
+</g></svg>

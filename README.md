@@ -1,31 +1,19 @@
-# Spool 3.1 — Préparation de spools de tuyauterie
+# Spool
 
-Application HTML/JavaScript locale, en français/anglais, conçue pour GitHub Pages et l’utilisation hors connexion après première mise en cache. Auteur : Kamel Nasralli. Licence : MIT (voir `LICENSE`).
+Application web pour créer les spools d'un isométrique : on choisit l'ISO (et la page), une pièce de sa liste de matériel, la quantité (ou la longueur d'un tube) et le numéro du spool. Elle fonctionne dans le navigateur, sans serveur ; les données restent sur l'appareil.
 
-## Démarrage
-1. Décompresser l’archive.
-2. Publier le contenu du dossier sur GitHub Pages, ou ouvrir `index.html` pour les fonctions locales de base.
-3. Créer un projet, saisir/importer les lignes, puis consulter les onglets Assemblage, Rapport et Soudure.
-4. Dans Rapport, cliquer sur **Export Excel .xlsx** pour générer un classeur multi-feuilles.
-5. Dans Scanner, sélectionner des PDF/JPG/PNG. Voir `engines/README.md` pour activer les moteurs PDF/OCR hors connexion.
+**Créé par Kamel Nasralli** · Version 3.4 · Licence MIT
 
-## Export Excel
-Le fichier `.xlsx` est un classeur Office Open XML généré localement. Feuilles : `Nomenclature`, `Synthèse spools`, `Soudures chantier`, `Contrôles`. Les valeurs numériques sont exportées comme nombres Excel.
+## Fonctionnalités
 
-## Scanner : transparence sur les moteurs
-L’interface du scanner est intégrée. L’extraction PDF et l’OCR nécessitent les distributions locales PDF.js et Tesseract.js dans `vendor/`. Elles ne sont pas incluses dans cette archive, car l’environnement de création n’avait pas d’accès réseau. Aucun CDN n’est appelé. Sans les moteurs, l’aperçu PDF natif et l’affichage des images restent disponibles.
+- **Créer spools** (onglet d'ouverture) : description en liste déroulante, quantité, n° de spool ; tubes répartis sur plusieurs spools (longueur découpée) avec leurs deux extrémités et la longueur de coupe ; joints à souder réglables par pièce (auto, 0 à 4) ; affectation de plusieurs pièces à la fois ; récapitulatif par spool (pièces, joints, pouces, kg).
+- **Assemblage, Information, Rapport par spool** : liste de matériel, poids, surface de peinture, totaux par ISO et par spool.
+- **Soudure, Soudure atelier (SW) et chantier (FW)** : joints et pouces à souder calculés sur la liste de matériel, une soudure par joint, filtre ISO + page.
+- **Scanner d'isométriques** : lecture du cartouche et du tableau de liste de matériel uniquement ; joints calculés par les règles.
+- Export CSV / Excel / .json.
 
-L’OCR ne certifie pas la reconnaissance des symboles de soudure ni l’affectation des pièces aux spools. Vérifier chaque résultat sur le dessin original.
+Les données de cette application sont séparées de celles de « Poids tuyauterie + scan » : on peut utiliser les deux sur le même site. Pour passer un projet de l'une à l'autre, utiliser la sauvegarde .json.
 
-## Calculs et limites
-- Tube : poids théorique à partir du diamètre extérieur, de l’épaisseur disponible dans la table locale et de la densité matériau.
-- Peinture : surface estimée selon la géométrie disponible.
-- Raccords, brides, vannes et pièces libres : plusieurs masses sont indicatives ou nécessitent une masse/surface imposée. Ce prototype ne remplace pas les tables normatives complètes ni les fiches fabricants.
-- Les résultats doivent être vérifiés avant utilisation pour achat, fabrication ou contrôle qualité.
+## Installation
 
-## Fichiers
-- `index.html` : application principale.
-- `manifest.webmanifest`, `sw.js`, `icons/`, `favicon.svg` : PWA.
-- `spool_import_v3.json` : exemple d’import.
-- `tests.js` : contrôles de structure basiques, pas une validation industrielle complète.
-- `engines/README.md` : installation des moteurs PDF/OCR.
+Déposer tout le contenu du dossier à la racine du dépôt GitHub Pages (index.html, manifest.webmanifest, sw.js, icônes).
